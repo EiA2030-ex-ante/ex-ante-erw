@@ -89,18 +89,8 @@ All inputs are public datasets:
 | IEA / Ember / GET.invest (2022–24) | country electricity prices and grid carbon intensity |
 | FAOSTAT producer prices (2016–20) | crop revenue valuation |
 
-## 5. Preliminary results
+## 5. Indicator-map gallery
 
-> These are *indicator-level* results from the completed upstream blocks (B1–B6). The headline profitability, supply-curve, and sensitivity results (B7–B9) are being finalised and will be released with the working paper.
-
-**Highlights so far:**
-
-- **Basalt feedstock is geographically concentrated but not rare.** Basalt and gabbro outcrops cover roughly **2 % of the SSA cropland-context area** (~1.4 million source cells), clustered along the East African Rift, the Ethiopian Highlands, the Cameroon line, and southern Africa.
-- **Logistics, not rock, is the binding cost.** The mean delivered basalt price across SSA cropland is **≈ $41 / t** against a $10 / t quarry-gate price — i.e. for the average pixel, three-quarters of the delivered cost is transport. Mean travel time to the nearest source is ≈ 14 h, and the 1,000 km haul cap binds for about half of all cropland pixels.
-- **The CDR-favourable zone matches the agronomic need.** Carbon-removal potential per tonne of basalt is strongest in the warm, humid, acidic-soil belts (Congo basin margins, Guinea coast, East African highlands) — the same regions where soil acidity most suppresses yields, which is what makes the joint carbon + agronomy case distinctive.
-- **Aridity meaningfully discounts CDR in the Sahel and southern drylands.** In dry climates a sizeable share of the alkalinity produced by weathering precipitates locally as pedogenic carbonate rather than exporting to the ocean, reducing creditable removal exactly where transport distances are also longest.
-
-### Indicator-map gallery
 
 | | |
 |---|---|
