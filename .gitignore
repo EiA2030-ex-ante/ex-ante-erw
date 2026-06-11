@@ -1,0 +1,25 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+*.Rproj
+
+# data layers (distributed separately / fetched on first run)
+data/*.tif
+data/*.csv
+data/*.gdb/
+data/soilgrids/
+data/landuse/
+data/gadm/
+data/access/
+data/ecocrop_f/
+
+# OS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.out

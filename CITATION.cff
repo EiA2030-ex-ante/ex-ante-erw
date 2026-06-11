@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it as below."
+title: "Ex-Ante ERW: a geospatial ex-ante profitability model for Enhanced Rock Weathering with basalt in Sub-Saharan Africa"
+type: software
+authors:
+  - given-names: Bisrat
+    family-names: Haile
+    email: bismignot@gmail.com
+repository-code: "https://github.com/bsrthyle/ex-ante-erw"
+abstract: >-
+  Per-pixel ex-ante profitability of basalt-based Enhanced Rock Weathering
+  across cropland in 47 Sub-Saharan African countries and 23 crops,
+  decomposing gross margin into a carbon-dioxide-removal credit term,
+  an agronomic yield-uplift term, and a delivered-cost term, with
+  supply-constrained deployment ranking and multi-axis sensitivity analysis.
+keywords:
+  - enhanced rock weathering
+  - carbon dioxide removal
+  - soil acidity
+  - Sub-Saharan Africa
+  - geospatial modelling
+  - agricultural economics
+license: MIT
+status: in-preparation
+date-released: "2026-06-11"
