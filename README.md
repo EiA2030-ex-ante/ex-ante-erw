@@ -99,10 +99,32 @@ All inputs are public datasets:
   <img src="docs/maps/profitability/ssa_gm_npv_targeted.png" alt="Crop-weighted gross margin ($/ha) — NPV regime, soil-targeted allocation" width="80%">
 </p>
 
-| | |
-|---|---|
-| ![Profitable pixels](docs/maps/profitability/profitable_mask_npv_targeted.png) **Profitable cropland** — pixels where the combined gross margin is positive at current assumptions. Profitable clusters concentrate where acidic soils, humid climate, and nearby basalt coincide: the Guinea coast, the Ethiopian and East African highlands, the Congo-basin margins, Madagascar, and parts of southern Africa. | ![Breakeven carbon price](docs/maps/profitability/breakeven_carbon_npv_targeted.png) **Breakeven carbon price ($/t CO₂)** — the carbon price at which each pixel turns profitable. The best locations break even well below $100/t CO₂; remote or weakly responding areas need several hundred dollars. |
-| ![Maize gross margin](docs/maps/profitability/crop_gm_MAIZ_npv_targeted.png) **Gross margin — maize** — per-crop view of the same accounting for SSA's most widely grown staple. | ![Groundnut gross margin](docs/maps/profitability/crop_gm_GROU_npv_targeted.png) **Gross margin — groundnut** — crop choice matters: producer prices and acidity response shift the profitable frontier crop by crop. |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/maps/profitability/profitable_mask_npv_targeted.png" alt="Profitable cropland mask" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/maps/profitability/breakeven_carbon_npv_targeted.png" alt="Breakeven carbon price" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Profitable cropland</b> — pixels where the combined gross margin is positive at current assumptions. Profitable clusters concentrate where acidic soils, humid climate, and nearby basalt coincide: the Guinea coast, the Ethiopian and East African highlands, the Congo-basin margins, Madagascar, and parts of southern Africa.</td>
+    <td valign="top"><b>Breakeven carbon price ($/t CO₂)</b> — the carbon price at which each pixel turns profitable. The best locations break even well below $100/t CO₂; remote or weakly responding areas need several hundred dollars.</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/maps/profitability/crop_gm_MAIZ_npv_targeted.png" alt="Gross margin — maize" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/maps/profitability/crop_gm_GROU_npv_targeted.png" alt="Gross margin — groundnut" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Gross margin — maize</b> — per-crop view of the same accounting for SSA's most widely grown staple.</td>
+    <td valign="top"><b>Gross margin — groundnut</b> — crop choice matters: producer prices and acidity response shift the profitable frontier crop by crop.</td>
+  </tr>
+</table>
 
 The full preliminary set — three temporal regimes (year-1 / NPV / equilibrium), four allocation rules, per-crop gross margins, profitable-area masks, and breakeven carbon prices — is in [`docs/maps/profitability/`](docs/maps/profitability/). The twelve input-indicator maps behind these results (soil pH, basalt requirement, CDR surfaces, logistics, energy) are in [`docs/maps/`](docs/maps/).
 
