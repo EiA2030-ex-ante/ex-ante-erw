@@ -6,12 +6,15 @@ authors:
   - given-names: Bisrat H.
     family-names: Gebrekidan
     email: b.gebrekidan@cgiar.org
+    affiliation: "International Maize and Wheat Improvement Center (CIMMYT)"
   - given-names: Jordan
     family-names: Chamberlin
     email: j.chamberlin@cgiar.org
+    affiliation: "International Maize and Wheat Improvement Center (CIMMYT)"
   - given-names: Tesfaye S.
     family-names: Sida
     email: t.sida@cgiar.org
+    affiliation: "International Maize and Wheat Improvement Center (CIMMYT)"
 
 
 repository-code: "https://github.com/bsrthyle/ex-ante-erw"

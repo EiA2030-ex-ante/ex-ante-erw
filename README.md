@@ -141,7 +141,7 @@ If you reference this work before the working paper is out, please cite the repo
 
 ## 10. Contact
 
-Bisrat Haile — bismignot@gmail.com
+Bisrat Gebrekidan — b.gebrekidan@cgiar.org
 
 ---
 
