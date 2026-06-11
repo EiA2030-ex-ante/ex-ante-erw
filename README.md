@@ -2,7 +2,7 @@
 
 **A geospatial ex-ante profitability model for Enhanced Rock Weathering (ERW) with basalt across Sub-Saharan African cropland.**
 
-> **🚧 Code release pending.** The analysis behind this repository is still being finalised. This repository currently documents *what* we model, *how* the pipeline is structured, and a first set of indicator results. The full R pipeline, parameter catalogue, and final outputs will be published here once the working paper is complete. Watch/star the repo to be notified.
+> **🚧 Code release pending.** The analysis behind this repository is still being finalised. This repository currently documents *what* we model, *how* the pipeline is structured, and preliminary profitability results. The full R pipeline, parameter catalogue, and final outputs will be published here once the working paper is complete. Watch/star the repo to be notified.
 
 ---
 
@@ -89,17 +89,22 @@ All inputs are public datasets:
 | IEA / Ember / GET.invest (2022–24) | country electricity prices and grid carbon intensity |
 | FAOSTAT producer prices (2016–20) | crop revenue valuation |
 
-## 5. Indicator-map gallery
+## 5. Preliminary result maps
 
+> Preliminary outputs from the current model run (NPV regime, soil-targeted allocation, carbon price $150/t CO₂, MRV $30/t CO₂ unless noted). Maps and numbers may change before the final release.
+
+**Where ERW pays.** The flagship output: the crop-weighted gross margin of a basalt programme on every cropland pixel, combining carbon credits, yield uplift, and delivered costs.
+
+<p align="center">
+  <img src="docs/maps/profitability/ssa_gm_npv_targeted.png" alt="Crop-weighted gross margin ($/ha) — NPV regime, soil-targeted allocation" width="80%">
+</p>
 
 | | |
 |---|---|
-| ![Soil pH](docs/maps/01-soil-ph.png) **Soil pH (cropland)** — the underlying acidity problem | ![Basalt rate](docs/maps/02-basalt-rate-merlos.png) **Basalt requirement (t/ha)** — soil-targeted application rate |
-| ![CDR per tonne](docs/maps/03-cdr-per-t-basalt.png) **CDR per tonne of basalt** — where each tonne removes the most CO₂ | ![CDR yield](docs/maps/04-cdr-yield-merlos.png) **CDR yield (t CO₂/ha)** — removal per hectare under targeted rates |
-| ![Climate factor](docs/maps/05-cdr-climate-factor.png) **Climate weathering factor** — temperature × moisture kinetics | ![Pedogenic fraction](docs/maps/06-pedogenic-fraction.png) **Pedogenic-carbonate fraction** — aridity discount on creditable CDR |
-| ![Electricity price](docs/maps/07-electricity-price.png) **Industrial electricity price** — drives grinding cost | ![Grid CI](docs/maps/08-grid-CI.png) **Grid carbon intensity** — drives the grinding-emissions penalty |
-| ![Basalt sources](docs/maps/09-basalt-sources.png) **Basalt & gabbro sources** — GLiM mafic outcrops | ![Travel time](docs/maps/10-basalt-traveltime.png) **Travel time to nearest source** — friction-surface routing |
-| ![Delivered price](docs/maps/11-basalt-delivered-price.png) **Delivered basalt price ($/t)** — quarry gate + transport | ![Feedstock class](docs/maps/12-feedstock-class.png) **Feedstock class** — basalt s.s. vs gabbro |
+| ![Profitable pixels](docs/maps/profitability/profitable_mask_npv_targeted.png) **Profitable cropland** — pixels where the combined gross margin is positive at current assumptions. Profitable clusters concentrate where acidic soils, humid climate, and nearby basalt coincide: the Guinea coast, the Ethiopian and East African highlands, the Congo-basin margins, Madagascar, and parts of southern Africa. | ![Breakeven carbon price](docs/maps/profitability/breakeven_carbon_npv_targeted.png) **Breakeven carbon price ($/t CO₂)** — the carbon price at which each pixel turns profitable. The best locations break even well below $100/t CO₂; remote or weakly responding areas need several hundred dollars. |
+| ![Maize gross margin](docs/maps/profitability/crop_gm_MAIZ_npv_targeted.png) **Gross margin — maize** — per-crop view of the same accounting for SSA's most widely grown staple. | ![Groundnut gross margin](docs/maps/profitability/crop_gm_GROU_npv_targeted.png) **Gross margin — groundnut** — crop choice matters: producer prices and acidity response shift the profitable frontier crop by crop. |
+
+The full preliminary set — three temporal regimes (year-1 / NPV / equilibrium), four allocation rules, per-crop gross margins, profitable-area masks, and breakeven carbon prices — is in [`docs/maps/profitability/`](docs/maps/profitability/). The twelve input-indicator maps behind these results (soil pH, basalt requirement, CDR surfaces, logistics, energy) are in [`docs/maps/`](docs/maps/).
 
 ## 6. Outputs the final release will include
 
@@ -133,6 +138,7 @@ ex-ante-erw/
     ├── erw-conceptual-framework.{png,svg}
     ├── erw-pipeline-flow.{png,svg}
     └── maps/            ← 12-panel indicator-map gallery
+        └── profitability/  ← preliminary gross-margin, breakeven, and profitable-area maps
 ```
 
 ## 9. Citation
